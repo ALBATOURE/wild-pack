@@ -1,3 +1,4 @@
 # Changelog
 
 - 2025-07-18: wire up wallet connect
+- 2025-07-20: add initial project scaffold
