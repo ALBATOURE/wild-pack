@@ -6,3 +6,4 @@
 - 2025-07-20: add events for tracking
 - 2025-08-04: optimize tokenURI loop
 - 2025-08-04: add security notes
+- 2025-08-04: add frontend skeleton
