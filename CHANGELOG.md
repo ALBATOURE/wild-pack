@@ -5,3 +5,4 @@
 - 2025-07-20: update README with setup instructions
 - 2025-07-20: add events for tracking
 - 2025-08-04: optimize tokenURI loop
+- 2025-08-04: add security notes
