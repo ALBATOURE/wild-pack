@@ -10,3 +10,4 @@
 - 2025-08-06: update README with setup instructions
 - 2025-08-07: improve error handling in deploy script
 - 2025-08-07: improve error handling in deploy script
+- 2025-08-16: configure hardhat network
